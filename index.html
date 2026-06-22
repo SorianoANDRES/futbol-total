@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>⚽ Fútbol Total</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <header>
+        <h1>⚽ Fútbol Total</h1>
+        <p>Estadísticas, jugadores y emoción</p>
+    </header>
+
+    <nav>
+        <button class="tab-btn active" data-tab="inicio">🏠 Inicio</button>
+        <button class="tab-btn" data-tab="jugadores">👟 Jugadores</button>
+        <button class="tab-btn" data-tab="partidos">📅 Partidos</button>
+        <button class="tab-btn" data-tab="tabla">📊 Tabla</button>
+    </nav>
+
+    <main>
+        <!-- SECCIÓN INICIO -->
+        <section id="inicio" class="tab-content active">
+            <div class="hero">
+                <h2>Bienvenido al Fútbol Total</h2>
+                <p>La pasión del fútbol en un solo lugar</p>
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <h3>🏆</h3>
+                        <p>Liga 2026</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3>⚽</h3>
+                        <p>+1000 goles</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3>👥</h3>
+                        <p>500 jugadores</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN JUGADORES -->
+        <section id="jugadores" class="tab-content">
+            <h2>🌟 Jugadores Destacados</h2>
+            <div class="players-grid" id="playersGrid">
+                <!-- JS inserta aquí -->
+            </div>
+        </section>
+
+        <!-- SECCIÓN PARTIDOS -->
+        <section id="partidos" class="tab-content">
+            <h2>📅 Próximos Partidos</h2>
+            <div class="matches-list" id="matchesList">
+                <!-- JS inserta aquí -->
+            </div>
+        </section>
+
+        <!-- SECCIÓN TABLA -->
+        <section id="tabla" class="tab-content">
+            <h2>📊 Tabla de Posiciones</h2>
+            <table id="standingsTable">
+                <thead>
+                    <tr>
+                        <th>#</th>
+                        <th>Equipo</th>
+                        <th>PJ</th>
+                        <th>G</th>
+                        <th>E</th>
+                        <th>P</th>
+                        <th>Pts</th>
+                    </tr>
+                </thead>
+                <tbody id="standingsBody">
+                    <!-- JS inserta aquí -->
+                </tbody>
+            </table>
+        </section>
+    </main>
+
+    <footer>
+        <p>⚽ Hecho con pasión por fans del fútbol | GitHub Pages</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
